@@ -1,0 +1,21 @@
+# Core application
+streamlit==1.63.0
+langgraph==1.2.11
+langchain-core==1.6.2
+pydantic==2.13.5
+python-dotenv==1.2.3
+
+# Data, analysis and charts
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+plotly==7.0.0
+
+# Model providers - install the one named by LLM_PROVIDER in your .env
+langchain-google-genai==4.4.0
+langchain-openai==1.6.2
+langchain-anthropic==1.7.2
+# langchain-ollama  # uncomment for LLM_PROVIDER=ollama
+
+# Development
+pytest==9.1.1

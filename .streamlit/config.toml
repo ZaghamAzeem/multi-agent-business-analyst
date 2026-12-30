@@ -1,0 +1,19 @@
+[theme]
+base = "dark"
+primaryColor = "#3ED6C5"
+backgroundColor = "#0B0F14"
+secondaryBackgroundColor = "#131A22"
+textColor = "#E8EEF4"
+font = "sans serif"
+
+[client]
+# Business users should never be shown a Python traceback. Errors are caught and
+# reported in plain language by the application itself.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
